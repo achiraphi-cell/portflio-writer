@@ -1,0 +1,214 @@
+:root {
+  /* แก้ไขสีเน้นหลัก (Accent Color) ของธีมอียิปต์–โรมันได้ที่นี่ */
+  --portfolio-accent: #b08434;
+
+  /* แก้ไขสีพื้นหลังและพื้นผิวในโหมดสว่าง (สีขาวสะอาดตา) ได้ที่นี่ */
+  --portfolio-bg: #ffffff;
+  --portfolio-surface: #faf8f4;
+  --portfolio-border: #e5dec9;
+  --portfolio-text-accent: #8c6520;
+}
+
+[data-bs-theme="dark"] {
+  /* แก้ไขสีพื้นหลังและพื้นผิวในโหมดมืดได้ที่นี่ */
+  --portfolio-bg: #151311;
+  --portfolio-surface: #1e1b18;
+  --portfolio-border: #3a3328;
+  --portfolio-text-accent: #dcb76c;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  /* แก้ไขฟอนต์หลักภาษาไทยได้ที่นี่ */
+  font-family: "Noto Sans Thai", "Tahoma", system-ui, -apple-system, sans-serif;
+  background-color: var(--portfolio-bg);
+  line-height: 1.75;
+}
+
+.portfolio-header {
+  background-color: var(--portfolio-bg);
+  border-color: var(--portfolio-border) !important;
+}
+
+.navbar-brand {
+  letter-spacing: 0.02em;
+}
+
+.nav-link {
+  position: relative;
+  font-weight: 500;
+}
+
+.nav-link:hover,
+.nav-link:focus-visible {
+  color: var(--portfolio-text-accent);
+}
+
+.classical-emblem {
+  display: inline-block;
+  width: 0.75rem;
+  height: 0.75rem;
+  border: 2px solid var(--portfolio-accent);
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.portfolio-section {
+  padding-top: 4rem;
+  padding-bottom: 4rem;
+}
+
+.hero-section {
+  padding-top: 4.5rem;
+}
+
+.classical-frame {
+  max-width: 880px;
+  background-color: var(--portfolio-surface);
+  border: 1px solid var(--portfolio-border);
+  border-top: 4px solid var(--portfolio-accent);
+  border-bottom: 4px solid var(--portfolio-accent);
+  border-radius: 0.25rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.04);
+}
+
+.contact-box {
+  max-width: 680px;
+}
+
+.section-roman-tag {
+  font-family: "Cinzel", "Noto Sans Thai", serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  color: var(--portfolio-text-accent);
+  text-transform: uppercase;
+}
+
+.classical-rule {
+  position: relative;
+  width: 140px;
+  height: 2px;
+  background-color: var(--portfolio-accent);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.classical-diamond {
+  width: 10px;
+  height: 10px;
+  background-color: var(--portfolio-accent);
+  transform: rotate(45deg);
+  outline: 4px solid var(--portfolio-bg);
+}
+
+.classical-frame .classical-diamond {
+  outline-color: var(--portfolio-surface);
+}
+
+.section-divider {
+  position: relative;
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    var(--portfolio-accent) 30%,
+    var(--portfolio-accent) 70%,
+    transparent
+  );
+  opacity: 0.55;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.classical-card {
+  background-color: var(--portfolio-surface);
+  border: 1px solid var(--portfolio-border);
+  border-top: 3px solid var(--portfolio-accent);
+  border-radius: 0.25rem;
+  transition: transform 0.2s ease, border-color 0.2s ease;
+}
+
+.classical-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--portfolio-accent);
+}
+
+.card-accent-title {
+  color: var(--portfolio-text-accent);
+  border-bottom: 1px solid var(--portfolio-border);
+  padding-bottom: 0.5rem;
+}
+
+.accent-bullet {
+  width: 0.5rem;
+  height: 0.5rem;
+  margin-top: 0.55rem;
+  background-color: var(--portfolio-accent);
+  transform: rotate(45deg);
+  flex-shrink: 0;
+}
+
+.classical-badge {
+  background-color: transparent;
+  color: var(--portfolio-text-accent);
+  border: 1px solid var(--portfolio-accent);
+  font-weight: 500;
+}
+
+.classical-btn-primary {
+  background-color: var(--portfolio-accent);
+  border: 1px solid var(--portfolio-accent);
+  color: #ffffff;
+  font-weight: 500;
+}
+
+.classical-btn-primary:hover,
+.classical-btn-primary:focus-visible {
+  filter: brightness(0.92);
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: #ffffff;
+}
+
+.classical-btn-outline,
+.classical-toggle-btn {
+  background-color: transparent;
+  border: 1px solid var(--portfolio-accent);
+  color: var(--portfolio-text-accent);
+  font-weight: 500;
+}
+
+.classical-btn-outline:hover,
+.classical-btn-outline:focus-visible,
+.classical-toggle-btn:hover,
+.classical-toggle-btn:focus-visible {
+  background-color: var(--portfolio-accent);
+  border-color: var(--portfolio-accent);
+  color: #ffffff;
+}
+
+.intro-text {
+  max-width: 65ch;
+}
+
+footer {
+  border-color: var(--portfolio-border) !important;
+}
+
+@media (max-width: 575.98px) {
+  .portfolio-section {
+    padding-top: 2.75rem;
+    padding-bottom: 2.75rem;
+  }
+
+  .hero-section {
+    padding-top: 3rem;
+  }
+}
